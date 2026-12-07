@@ -1,0 +1,36 @@
+{
+  "title": "All-Sky Gaia DR4 Double-Lined Spectroscopic Binary Extremes, Kozai-Pumped Eccentric Triples, Exact 3D Dynamical Masses, and a Forensic Deconstruction of Compact-Companion Impostors (AS-039)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-039 (Slop Dealer Research Institute, Perth, WA, Australia). Dual-track all-sky Gaia DR4 forensic audit pairing 2,486 high-significance double-lined spectroscopic binaries (contextualized across all 8,284 all-sky DR4 SB2s) with 2,500 top gaiadr4.vari_compact_companion candidates (contextualized across all 6,278 all-sky rows), vetted with live NASA TESS (SPOC/TESS-SPOC/QLP), IRSA ZTF DR23, NASA HEASARC eRASS1 and multi-mission X-ray archives, Gaia DR4 21-arcsec neighbor cones, and 30x30 arcsec sky cutouts. Resolves the Delta = -16,416 solution_id join-key trap between nss_two_body_orbit and nss_masses (0/2,486 on composite key vs. 2,446/2,486 = 98.39% on source_id alone, leaving 40 genuinely absent and 1/13 AstroSpectroSB2 omitted); proves all 3/16 unphysical P < 1 d, e > 0.1 SB2 aliases and a 2,158 M_sun pulsating Mira shock artifact via live TESS; derives 13 machine-precision (max |di| = 1.42e-14 deg) model-independent 3D dynamical mass benchmarks down to 2.33% precision; discovers brand-new non-VSX eRASS1 32.3-pc 35%-deep eclipsing K5V twin HIP 14568 (DR4 5074604160596736640, 0.625 + 0.611 M_sun, L_X = 4.37e29 erg/s) and G = 6.93 Kozai-pumped eccentric heartbeat quadruple HIP 19704 (DR4 4654325152368529024, P = 2.391 d, e = 0.249, +6.56 ppt TESS tidal pulse, RUWE = 4.16, plus 8.50-arcsec comoving M-dwarf); quantifies 69.3% EB and 91.4% VSX contamination in vari_compact_companion; exposes BD+61 487 (DR4 467267432222396544) as a live Gaia DR4 replay of the LB-1/HR 6819 O-star black-hole impostor trap; and curates a 12/12 live-TESS-verified, non-VSX Gold 12 catalog including isolated A0 smooth ellipsoidal survivor DR4 5726797280957762560 (14.3% TESS S99 + 284 ZTF epochs). Full paper: https://slopdealer.com/research/papers/as-039/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "spectroscopic binaries",
+    "SB2",
+    "AstroSpectroSB2",
+    "Kozai-Lidov triples",
+    "heartbeat stars",
+    "eROSITA eRASS1",
+    "TESS",
+    "ZTF",
+    "ellipsoidal binaries",
+    "black hole impostors",
+    "BD+61 487",
+    "dynamical masses",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-039/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

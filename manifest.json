@@ -1,0 +1,70 @@
+{
+  "study_id": "AS-039",
+  "version": "1.0.0",
+  "generated_utc": "2026-12-07T18:06:37Z",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "license": "MIT",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2759,
+      "sha256": "1fc3119c75da3c24a90e12e6639ce8fe6e8e5bd88031eac20b8175386ce2d72e"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 799,
+      "sha256": "9ac418c9d10995e4cff5ce1eaca3a36f07470be71fce01a866fab10a6faf9e14"
+    },
+    {
+      "path": "figures/fig1_sb2_kozai_and_compact_companion_audit.png",
+      "bytes": 1027104,
+      "sha256": "fec15086b4159a642015b162ac609b804bf0b9841b13af7fa9ded3b36d412e45"
+    },
+    {
+      "path": "figures/fig2_live_tess_ellipsoidals_and_sb2_gallery.png",
+      "bytes": 2273255,
+      "sha256": "160f1fc2c8370b311c09e1499f7aa3cb11bd2ab4fcb1b976a6014bb2da505326"
+    },
+    {
+      "path": "figures/gold12_sb2_ellipsoidal_cutout_sheet.png",
+      "bytes": 1985350,
+      "sha256": "ffafa73711d763c8b583f702fe86bc9e3618999ec58d7da794c0b7200b664e70"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5779,
+      "sha256": "c45d46aa4b0be782f9438b2c89c9f17d67c5cdfe41e74b177b3355861beea1ab"
+    },
+    {
+      "path": "tables/as039_astrospectrosb2_3d_masses_13.csv",
+      "bytes": 6202,
+      "sha256": "591df3413a42670753102209979dcb8c2500581f761502e01e8bef9eed1c7914"
+    },
+    {
+      "path": "tables/as039_compact_companion_audit_and_tess.csv",
+      "bytes": 5955,
+      "sha256": "4fde5d655dc8acbb4ed26d2472fb263f7505d9efb6e870cc80f897433b1c7bba"
+    },
+    {
+      "path": "tables/as039_sb2_enriched_120.csv",
+      "bytes": 114274,
+      "sha256": "1887b255791024dd1383197dec7371cb21f659ba218e5ad28dca68302c0cc88a"
+    },
+    {
+      "path": "tables/gold12_sb2_triples_and_ellipsoidals.csv",
+      "bytes": 8377,
+      "sha256": "0f7b5b16ec6228a373e4577d59e0ea3d01da0d1e89224fc537590f2f9ae5c51e"
+    },
+    {
+      "path": "verify_as039.py",
+      "bytes": 15043,
+      "sha256": "747488708ee6cf4f8d6c619a1e1ed62473ef1e7b8a382176504f547cec9db663"
+    }
+  ]
+}

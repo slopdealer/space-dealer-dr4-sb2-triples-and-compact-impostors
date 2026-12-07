@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "All-Sky Gaia DR4 Double-Lined Spectroscopic Binary Extremes, Kozai-Pumped Eccentric Triples, Exact 3D Dynamical Masses, and a Forensic Deconstruction of Compact-Companion Impostors (AS-039)"
+message: "If you use these Gaia DR4 SB2 forensic audit tables, 3D dynamical mass benchmarks, Kozai-pumped triple discoveries, compact-companion impostor diagnostics, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-039/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-sb2-triples-and-compact-impostors"
