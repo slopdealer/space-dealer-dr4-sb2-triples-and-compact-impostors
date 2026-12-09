@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2730,
-      "sha256": "05e5edd1f55055a998866ac761a27dfe56d7207992aee745d429b8421c94a397"
+      "bytes": 1909,
+      "sha256": "7b4c4da9bae0febaadfa3989af61e3cd4717cc39cd2327ff646f09781b599cba"
     },
     {
       "path": "CITATION.cff",
       "bytes": 780,
-      "sha256": "f657c29c63dde15af6bbc087fb47d9558eaea410b087975f3636bd36be4ed058"
+      "sha256": "c11f0edbb58493f390e7a37bc9b0987ea2565704333bcc6687cda1d405c0a73b"
     },
     {
       "path": "figures/fig1_sb2_kozai_and_compact_companion_audit.png",
