@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** 2 objects are relabelled after a SIMBAD re-check; prior designations are credited for 5 catalogued objects; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Overview
 
 This open-data reproducibility archive accompanies Space Dealer Study AS-039, a dual-track all-sky Gaia DR4 investigation pairing **`2,486` high-significance double-lined spectroscopic binaries** (`2,295` `SB2`, `178` `EclipsingSpectroSB2`, `13` `AstroSpectroSB2`; contextualized across all `8,284` all-sky DR4 SB2s) with the **top `2,500` `gaiadr4.vari_compact_companion` candidates** (contextualized across all `6,278` all-sky rows), vetted with live NASA TESS (`SPOC`, `TESS-SPOC`, `QLP`), live IRSA ZTF DR23, NASA HEASARC `eROSITA eRASS1` and multi-mission X-ray catalogs, Gaia DR4 `21"` neighbor cones, and visually verified `30" x 30"` sky cutouts.
@@ -56,3 +58,17 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 Object also reported in an earlier study of this programme:
 
 - `5726797280957762560`: first reported in AS-016 (https://slopdealer.com/research/papers/as-016/).
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `5074604160596736640` | HIP 14568 | V* AE For | SIMBAD | spectroscopic binary; 72 references | 0.00 |
+| `5074604160596736640` | HIP 14568 | ASASSN-V J030806.71-244533.0 | ASAS-SN variable stars | ROT: | 4.70 |
+| `5726797280957762560` | TIC 307462961 | ASASSN-V J081724.02-123603.4 | ASAS-SN variable stars | RRC; period 0.46814 d | 0.06 |
+
+In particular, `HIP 14568` is the variable star AE For, a binary with 72 references in SIMBAD. Its description in this study as a brand-new discovery does not stand; the measurements reported here for it should be read as new data on a known system.
