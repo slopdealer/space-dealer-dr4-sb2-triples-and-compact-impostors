@@ -11,6 +11,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data reproducibility archive accompanies Space Dealer Study AS-039, a dual-track all-sky Gaia DR4 investigation pairing **`2,486` high-significance double-lined spectroscopic binaries** (`2,295` `SB2`, `178` `EclipsingSpectroSB2`, `13` `AstroSpectroSB2`; contextualized across all `8,284` all-sky DR4 SB2s) with the **top `2,500` `gaiadr4.vari_compact_companion` candidates** (contextualized across all `6,278` all-sky rows), vetted with live NASA TESS (`SPOC`, `TESS-SPOC`, `QLP`), live IRSA ZTF DR23, NASA HEASARC `eROSITA eRASS1` and multi-mission X-ray catalogs, Gaia DR4 `21"` neighbor cones, and visually verified `30" x 30"` sky cutouts.
@@ -74,6 +76,15 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | `5726797280957762560` | TIC 307462961 | ASASSN-V J081724.02-123603.4 | ASAS-SN variable stars | RRC; period 0.46814 d | 0.06 |
 
 In particular, `HIP 14568` is the variable star AE For, a binary with 72 references in SIMBAD. Its description in this study as a discovery does not stand; the measurements reported here for it should be read as new data on a known system.
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: for **2** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `2296386595036060416` | TYC 4595-00505-1 | Unchanged: Gold Discovery | The wide astrometric orbit (P = 42,147 d) fails the published Gaia reliability cut on orbit-size significance, so the third body needs independent velocities. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 0.7 against 0.8 needed), so it is a lower-confidence orbit. |
+| `5726797280957762560` | TIC 307462961 | Unchanged: Under Review (Known Object) | Survey catalogues classify this star as a pulsating variable (ATLAS, AJ 156, 241, 2018; ASAS-SN as an RRc star with period 0.468 days), which conflicts with an ellipsoidal binary reading. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
 
 ## Acknowledgements
 
