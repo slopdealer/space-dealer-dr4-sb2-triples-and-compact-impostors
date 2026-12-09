@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "All-Sky Gaia DR4 Double-Lined Spectroscopic Binary Extremes, Kozai-Pumped Eccentric Triples, Exact 3D Dynamical Masses, and a Forensic Deconstruction of Compact-Companion Impostors (AS-039)"
+title: "Gaia DR4 Double-Lined Binaries: A Mass-Table Join Error, Eccentric Short-Period Systems, Gaia-Derived 3D Masses, and Contamination of the Compact-Companion Table (AS-039)"
 message: "If you use these Gaia DR4 SB2 forensic audit tables, 3D dynamical mass benchmarks, Kozai-pumped triple discoveries, compact-companion impostor diagnostics, or verification scripts, please cite this study."
 type: dataset
 authors:
