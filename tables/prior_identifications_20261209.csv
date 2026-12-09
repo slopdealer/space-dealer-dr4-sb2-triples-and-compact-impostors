@@ -1,0 +1,8 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+4614931093856062464,HIP 23824,HD 35877,spectroscopic binary,50,2.98,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as young triple-lined hierarchical system HD 35877 (Tokovinin) (SIMBAD: HD 35877, 50 references). This row is an independent recovery, not a new discovery.",HIP 23824,
+5381545235356475648,HIP 57340,HD 102174,spectroscopic binary,12,0.53,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as G8III giant spectroscopic binary HD 102174 (SIMBAD: HD 102174, 12 references). This row is an independent recovery, not a new discovery.",HIP 57340,
+4654325152368529024,HIP 19704,HD 27346,spectroscopic binary,39,1.3,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as HD 27346 (spectroscopic binary, 39 references).",HIP 19704,
+3241121036121954816,HIP 25073,HD 35038,star,27,0.62,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as HD 35038 (star, 27 references).",HIP 25073,
+4964972543386420992,TYC 7009-00597-1,CD-38 746,spectroscopic binary,6,1.41,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as CD-38 746 (spectroscopic binary, 6 references).",,
+458543563370852096,TIC 624876340,TYC 3694-3624-1,spectroscopic binary,3,1.75,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as TYC 3694-3624-1 (spectroscopic binary, 3 references).",,
+5726797280957762560,TIC 307462961,ATO J124.3501-12.6009,pulsating variable,1,0.08,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as ATO J124.3501-12.6009 (pulsating variable, 1 reference).",,AS-016

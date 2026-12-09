@@ -5,6 +5,8 @@
 **License:** MIT  
 **Paper:** [https://slopdealer.com/research/papers/as-039/](https://slopdealer.com/research/papers/as-039/)
 
+> **Correction notice (9 December 2026).** 2 objects are relabelled after a SIMBAD re-check; prior designations are credited for 5 catalogued objects; 1 cross-reference to earlier studies is added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 This open-data reproducibility archive accompanies Space Dealer Study AS-039, a dual-track all-sky Gaia DR4 investigation pairing **`2,486` high-significance double-lined spectroscopic binaries** (`2,295` `SB2`, `178` `EclipsingSpectroSB2`, `13` `AstroSpectroSB2`; contextualized across all `8,284` all-sky DR4 SB2s) with the **top `2,500` `gaiadr4.vari_compact_companion` candidates** (contextualized across all `6,278` all-sky rows), vetted with live NASA TESS (`SPOC`, `TESS-SPOC`, `QLP`), live IRSA ZTF DR23, NASA HEASARC `eROSITA eRASS1` and multi-mission X-ray catalogs, Gaia DR4 `21"` neighbor cones, and visually verified `30" x 30"` sky cutouts.
@@ -36,3 +38,21 @@ python verify_as039.py
 ```
 
 Expected output: `SUMMARY: 16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 7 objects with a specific SIMBAD type or at least five references: **2** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **5** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. 1 object presented in this study was also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `4614931093856062464` | HIP 23824 | HD 35877 | spectroscopic binary | 50 | **Known Object (Independent Recovery).** Already in the literature as young triple-lined hierarchical system HD 35877 (Tokovinin) (SIMBAD: HD 35877, 50 references). This row is an independent recovery, not a new discovery. Named in the original text as HIP 23824. |
+| `5381545235356475648` | HIP 57340 | HD 102174 | spectroscopic binary | 12 | **Known Object (Independent Recovery).** Already in the literature as G8III giant spectroscopic binary HD 102174 (SIMBAD: HD 102174, 12 references). This row is an independent recovery, not a new discovery. Named in the original text as HIP 57340. |
+| `4654325152368529024` | HIP 19704 | HD 27346 | spectroscopic binary | 39 | Status unchanged. Named in the original text as HIP 19704. |
+| `3241121036121954816` | HIP 25073 | HD 35038 | star | 27 | Status unchanged. Named in the original text as HIP 25073. |
+| `4964972543386420992` | TYC 7009-00597-1 | CD-38 746 | spectroscopic binary | 6 | Status unchanged. |
+| `458543563370852096` | TIC 624876340 | TYC 3694-3624-1 | spectroscopic binary | 3 | Status unchanged. |
+| `5726797280957762560` | TIC 307462961 | ATO J124.3501-12.6009 | pulsating variable | 1 | Status unchanged. |
+
+Object also reported in an earlier study of this programme:
+
+- `5726797280957762560`: first reported in AS-016 (https://slopdealer.com/research/papers/as-016/).
