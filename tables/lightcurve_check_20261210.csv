@@ -1,0 +1,10 @@
+quantity,value,note
+Gaia G epochs,71,Gaia DR4 epoch photometry
+ZTF g / r epochs,240 / 284,"ZTF, flags 0"
+Lafler-Kinman z at 0.468142 d (Gaia G),7.5,against equal scans around random periods
+Lafler-Kinman z at 0.936284 d (Gaia G),9.3,
+Gaia BP/RP amplitude ratio at 0.936284 d,1.04,6-harmonic fit
+Gaia BP/RP amplitude ratio at 0.468142 d,1.01,
+ZTF g/r amplitude ratio at 0.936284 d,1.06,
+ZTF g/r amplitude ratio at 0.468142 d,1.02,
+RRc comparison: OGLE-BLG-RRLYR-37250 (AS-032) Gaia BP/RP ratio,1.51,at its period 0.300119 d

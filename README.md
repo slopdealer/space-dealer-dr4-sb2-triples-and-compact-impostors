@@ -13,6 +13,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Light-curve check (10 December 2026).** Gaia DR4 epoch photometry and ZTF light curves favour the binary reading of TIC 307462961 over its catalogue classification as an RRc pulsator. See the [section in this file](#light-curve-check-10-december-2026), `tables/lightcurve_check_20261210.csv` and `figures/lightcurve_check_20261210.png`. Archived versions before 1.2.0 predate this check.
+
 ## Overview
 
 This open-data reproducibility archive accompanies Space Dealer Study AS-039, a dual-track all-sky Gaia DR4 investigation pairing **`2,486` high-significance double-lined spectroscopic binaries** (`2,295` `SB2`, `178` `EclipsingSpectroSB2`, `13` `AstroSpectroSB2`; contextualized across all `8,284` all-sky DR4 SB2s) with the **top `2,500` `gaiadr4.vari_compact_companion` candidates** (contextualized across all `6,278` all-sky rows), vetted with live NASA TESS (`SPOC`, `TESS-SPOC`, `QLP`), live IRSA ZTF DR23, NASA HEASARC `eROSITA eRASS1` and multi-mission X-ray catalogs, Gaia DR4 `21"` neighbor cones, and visually verified `30" x 30"` sky cutouts.
@@ -85,6 +87,30 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | --- | --- | --- | --- |
 | `2296386595036060416` | TYC 4595-00505-1 | Unchanged: Gold Discovery | The wide astrometric orbit (P = 42,147 d) fails the published Gaia reliability cut on orbit-size significance, so the third body needs independent velocities. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 0.7 against 0.8 needed), so it is a lower-confidence orbit. |
 | `5726797280957762560` | TIC 307462961 | Unchanged: Under Review (Known Object) | Survey catalogues classify this star as a pulsating variable (ATLAS, AJ 156, 241, 2018; ASAS-SN as an RRc star with period 0.468 days), which conflicts with an ellipsoidal binary reading. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+
+## Light-curve check (10 December 2026)
+
+TIC 307462961 (Gaia DR4 `5726797280957762560`) is listed by ASAS-SN as an RRc pulsator with a period of 0.46814 d, and by Kostov et al. (2025) as a TESS eclipsing binary. This study read it as an ellipsoidal binary. We tested the two readings with Gaia DR4 epoch photometry in the G, BP and RP bands (71 G epochs, 2014 to 2019) and with ZTF g and r light curves (240 and 284 epochs, 2018 to 2025).
+
+Folded at 0.468142 d, the Gaia light curve splits into two branches with different maxima. Folded at twice that period, 0.936284 d, it forms one curve with two minima of similar depth and two maxima of unequal height, as expected for an ellipsoidal or contact binary.
+
+The colour of the variation separates the two readings. In RR Lyrae stars the brightness change is larger in blue light than in red light, because the temperature of the star changes through the cycle. In ellipsoidal and contact binaries the change is nearly the same in all bands. Measured at one common period, the ratio of the BP to the RP amplitude is 1.04 and the ratio of the ZTF g to the r amplitude is 1.06. The RRc star OGLE-BLG-RRLYR-37250 (study AS-032), measured the same way in Gaia, gives 1.51. The light curves therefore favour the binary reading, at a period of 0.936284 d. The status of the star stays Known Object, because Kostov et al. (2025) already list it as an eclipsing binary.
+
+| quantity | value | note |
+| --- | --- | --- |
+| Gaia G epochs | 71 | Gaia DR4 epoch photometry |
+| ZTF g / r epochs | 240 / 284 | ZTF, flags 0 |
+| Lafler-Kinman z at 0.468142 d (Gaia G) | 7.5 | against equal scans around random periods |
+| Lafler-Kinman z at 0.936284 d (Gaia G) | 9.3 |  |
+| Gaia BP/RP amplitude ratio at 0.936284 d | 1.04 | 6-harmonic fit |
+| Gaia BP/RP amplitude ratio at 0.468142 d | 1.01 |  |
+| ZTF g/r amplitude ratio at 0.936284 d | 1.06 |  |
+| ZTF g/r amplitude ratio at 0.468142 d | 1.02 |  |
+| RRc comparison: OGLE-BLG-RRLYR-37250 (AS-032) Gaia BP/RP ratio | 1.51 | at its period 0.300119 d |
+
+Machine-readable copy: `tables/lightcurve_check_20261210.csv`.
+
+![Light-curve check, 10 December 2026](figures/lightcurve_check_20261210.png)
 
 ## Acknowledgements
 

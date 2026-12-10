@@ -4,17 +4,17 @@
   "generated_utc": "2026-12-07T18:06:37Z",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
-  "file_count": 12,
+  "file_count": 14,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1909,
-      "sha256": "7b4c4da9bae0febaadfa3989af61e3cd4717cc39cd2327ff646f09781b599cba"
+      "bytes": 1890,
+      "sha256": "4fd3eec72c5f1eb9859d1e66e43811018dc50701eecfab9e1fdcbe7d94bd1549"
     },
     {
       "path": "CITATION.cff",
       "bytes": 780,
-      "sha256": "c11f0edbb58493f390e7a37bc9b0987ea2565704333bcc6687cda1d405c0a73b"
+      "sha256": "770314a44ab414ee689d15b90a978249a755d9dd0c81853fc7e67ab90ff17143"
     },
     {
       "path": "figures/fig1_sb2_kozai_and_compact_companion_audit.png",
@@ -32,14 +32,19 @@
       "sha256": "ffafa73711d763c8b583f702fe86bc9e3618999ec58d7da794c0b7200b664e70"
     },
     {
+      "path": "figures/lightcurve_check_20261210.png",
+      "bytes": 174467,
+      "sha256": "27f527c1a1f4f680cf543354cde51ad9714a5e14b2b393963b9e2d4b5de999f5"
+    },
+    {
       "path": "LICENSE",
       "bytes": 1116,
       "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
     },
     {
       "path": "README.md",
-      "bytes": 13560,
-      "sha256": "4af908f2e30920b4697bdba17847f32a61d667879eca2c0f98faa58d12b8b855"
+      "bytes": 16130,
+      "sha256": "a5d3b43e56a6da81b8706ef9fae5539965ada90480925b39e0c17a3b5502115f"
     },
     {
       "path": "tables/as039_astrospectrosb2_3d_masses_13.csv",
@@ -60,6 +65,11 @@
       "path": "tables/gold12_sb2_triples_and_ellipsoidals.csv",
       "bytes": 8377,
       "sha256": "0f7b5b16ec6228a373e4577d59e0ea3d01da0d1e89224fc537590f2f9ae5c51e"
+    },
+    {
+      "path": "tables/lightcurve_check_20261210.csv",
+      "bytes": 523,
+      "sha256": "f8615e2d27eeefb8e99af1aefd0a0fbf94ceb8d6ba8a9969cb51bfd40a38b9a6"
     },
     {
       "path": "verify_as039.py",
