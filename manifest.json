@@ -4,17 +4,17 @@
   "generated_utc": "2026-12-07T18:06:37Z",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
-  "file_count": 14,
+  "file_count": 15,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1920,
-      "sha256": "840f0f279077ff911b585a3399b646749d3ef26c1794db045fdbea43458fa0c9"
+      "bytes": 1819,
+      "sha256": "f2b18248c17a5cb747a80401ad4514ff6b449bccf058cb4b9ac7d2a938e2edda"
     },
     {
       "path": "CITATION.cff",
       "bytes": 780,
-      "sha256": "3196bf4fd9484487aff8d3e134cd34ceec8c38b36ef9241d8c06602958176996"
+      "sha256": "d2b6a621ce3dc08f90ef49a902575933f53b2e97f0fad606da40042b26afb07b"
     },
     {
       "path": "figures/fig1_sb2_kozai_and_compact_companion_audit.png",
@@ -75,6 +75,11 @@
       "path": "verify_as039.py",
       "bytes": 15119,
       "sha256": "17e99669c4d28686bc105a4141790fbcfe40beee2cedae9ad0f13898be90bcbe"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 337,
+      "sha256": "8d4645a96de1c35f6b613ae034c2f0d778546962e1e67d448b9ac43f6f907b41"
     }
   ]
 }
