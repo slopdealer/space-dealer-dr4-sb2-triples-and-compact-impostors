@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 Double-Lined Binaries: A Mass-Table Join Error, Eccentric Short-Period Systems, Gaia-Derived 3D Masses, and Contamination of the Compact-Companion Table (AS-039)",
   "upload_type": "dataset",
-  "description": "Matching 2,486 Gaia DR4 double-lined binaries to the nss_masses table on source_id and solution_id finds none, because the solution_id values differ by a constant; matching on source_id alone recovers 2,446. The study also shows that three of 16 short-period eccentric SB2 solutions are aliases, that 69% of the top 2,500 vari_compact_companion rows are eclipsing binaries, and that BD+61 487 repeats the known O-star black-hole impostor pattern. Most of the named bright systems are already known, including AE For and the Tokovinin triple HD 35877, and several orbits are already in Gaia DR3; the Gaia-derived 3D masses and new eROSITA X-ray detections are the main additions. Version 1.2.0 (2026-12-10) adds a light-curve check of TIC 307462961 with Gaia DR4 epoch photometry and ZTF, which favours a binary at 0.936284 d over the RRc classification. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-039/",
+  "description": "Matching 2,486 Gaia DR4 double-lined binaries to the nss_masses table on source_id and solution_id finds none, because the solution_id values differ by a constant; matching on source_id alone recovers 2,446. The study also shows that three of 16 short-period eccentric SB2 solutions are aliases, that 69% of the top 2,500 vari_compact_companion rows are eclipsing binaries, and that BD+61 487 repeats the known O-star black-hole impostor pattern. Most of the named bright systems are already known, including AE For and the Tokovinin triple HD 35877, and several orbits are already in Gaia DR3; the Gaia-derived 3D masses and new eROSITA X-ray detections are the main additions. Version 1.3.0 (2026-12-11) adds a catalogue audit notice: 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3. It supersedes version 1.2.0. Full paper: https://slopdealer.com/research/papers/as-039/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -33,5 +33,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-10"
+  "publication_date": "2026-12-11"
 }

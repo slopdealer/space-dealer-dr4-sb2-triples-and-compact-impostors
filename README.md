@@ -15,6 +15,8 @@
 
 > **Light-curve check (10 December 2026).** Gaia DR4 epoch photometry and ZTF light curves favour the binary reading of TIC 307462961 over its catalogue classification as an RRc pulsator. See the [section in this file](#light-curve-check-10-december-2026), `tables/lightcurve_check_20261210.csv` and `figures/lightcurve_check_20261210.png`. Archived versions before 1.2.0 predate this check.
 
+> **Catalogue audit notice (11 December 2026).** 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 This open-data reproducibility archive accompanies Space Dealer Study AS-039, a dual-track all-sky Gaia DR4 investigation pairing **`2,486` high-significance double-lined spectroscopic binaries** (`2,295` `SB2`, `178` `EclipsingSpectroSB2`, `13` `AstroSpectroSB2`; contextualized across all `8,284` all-sky DR4 SB2s) with the **top `2,500` `gaiadr4.vari_compact_companion` candidates** (contextualized across all `6,278` all-sky rows), vetted with live NASA TESS (`SPOC`, `TESS-SPOC`, `QLP`), live IRSA ZTF DR23, NASA HEASARC `eROSITA eRASS1` and multi-mission X-ray catalogs, Gaia DR4 `21"` neighbor cones, and visually verified `30" x 30"` sky cutouts.
@@ -86,15 +88,15 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
 | `2296386595036060416` | TYC 4595-00505-1 | Unchanged: Gold Discovery | The wide astrometric orbit (P = 42,147 d) fails the published Gaia reliability cut on orbit-size significance, so the third body needs independent velocities. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 0.7 against 0.8 needed), so it is a lower-confidence orbit. |
-| `5726797280957762560` | TIC 307462961 | Unchanged: Under Review (Known Object) | Survey catalogues classify this star as a pulsating variable (ATLAS, AJ 156, 241, 2018; ASAS-SN as an RRc star with period 0.468 days), which conflicts with an ellipsoidal binary reading. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `5726797280957762560` | TIC 307462961 | Unchanged: Under Review (Known Object) | Survey catalogues classify this star as a pulsating variable (ATLAS, AJ 156, 241, 2018; ASAS-SN as an RRc star with period 0.468 days), which conflicts with an ellipsoidal binary reading. This position is in the Kostov et al. (2025, ApJS 279, 50) list of TESS targets selected by machine learning for possible eclipses; that list is not a catalogue of confirmed eclipsing binaries (corrected 11 December 2026). |
 
 ## Light-curve check (10 December 2026)
 
-TIC 307462961 (Gaia DR4 `5726797280957762560`) is listed by ASAS-SN as an RRc pulsator with a period of 0.46814 d, and by Kostov et al. (2025) as a TESS eclipsing binary. This study read it as an ellipsoidal binary. We tested the two readings with Gaia DR4 epoch photometry in the G, BP and RP bands (71 G epochs, 2014 to 2019) and with ZTF g and r light curves (240 and 284 epochs, 2018 to 2025).
+TIC 307462961 (Gaia DR4 `5726797280957762560`) is listed by ASAS-SN as an RRc pulsator with a period of 0.46814 d, and appears on the Kostov et al. (2025) list of TESS targets selected by machine learning for possible eclipses, which is not a catalogue of confirmed eclipsing binaries. This study read it as an ellipsoidal binary. We tested the two readings with Gaia DR4 epoch photometry in the G, BP and RP bands (71 G epochs, 2014 to 2019) and with ZTF g and r light curves (240 and 284 epochs, 2018 to 2025).
 
 Folded at 0.468142 d, the Gaia light curve splits into two branches with different maxima. Folded at twice that period, 0.936284 d, it forms one curve with two minima of similar depth and two maxima of unequal height, as expected for an ellipsoidal or contact binary.
 
-The colour of the variation separates the two readings. In RR Lyrae stars the brightness change is larger in blue light than in red light, because the temperature of the star changes through the cycle. In ellipsoidal and contact binaries the change is nearly the same in all bands. Measured at one common period, the ratio of the BP to the RP amplitude is 1.04 and the ratio of the ZTF g to the r amplitude is 1.06. The RRc star OGLE-BLG-RRLYR-37250 (study AS-032), measured the same way in Gaia, gives 1.51. The light curves therefore favour the binary reading, at a period of 0.936284 d. The status of the star stays Known Object, because Kostov et al. (2025) already list it as an eclipsing binary.
+The colour of the variation separates the two readings. In RR Lyrae stars the brightness change is larger in blue light than in red light, because the temperature of the star changes through the cycle. In ellipsoidal and contact binaries the change is nearly the same in all bands. Measured at one common period, the ratio of the BP to the RP amplitude is 1.04 and the ratio of the ZTF g to the r amplitude is 1.06. The RRc star OGLE-BLG-RRLYR-37250 (study AS-032), measured the same way in Gaia, gives 1.51. The light curves therefore favour the binary reading, at a period of 0.936284 d. The star stays labelled as a known object, because ASAS-SN already catalogues it as a variable star with this light curve.
 
 | quantity | value | note |
 | --- | --- | --- |
@@ -111,6 +113,16 @@ The colour of the variation separates the two readings. In RR Lyrae stars the br
 Machine-readable copy: `tables/lightcurve_check_20261210.csv`.
 
 ![Light-curve check, 10 December 2026](figures/lightcurve_check_20261210.png)
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `4534411486541003776` | TYC 2112-01695-1 | **Known Object (Independent Recovery)** (was Gold Discovery) | Gaia DR3 already lists an astrometric orbit with the same 219.8 day period (Gaia Collaboration, Arenou et al. 2023). The double-lined orbit and the component masses are reported here. |
 
 ## Acknowledgements
 

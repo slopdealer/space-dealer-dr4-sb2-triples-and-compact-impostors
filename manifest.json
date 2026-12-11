@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1890,
-      "sha256": "4fd3eec72c5f1eb9859d1e66e43811018dc50701eecfab9e1fdcbe7d94bd1549"
+      "bytes": 1920,
+      "sha256": "840f0f279077ff911b585a3399b646749d3ef26c1794db045fdbea43458fa0c9"
     },
     {
       "path": "CITATION.cff",
       "bytes": 780,
-      "sha256": "770314a44ab414ee689d15b90a978249a755d9dd0c81853fc7e67ab90ff17143"
+      "sha256": "3196bf4fd9484487aff8d3e134cd34ceec8c38b36ef9241d8c06602958176996"
     },
     {
       "path": "figures/fig1_sb2_kozai_and_compact_companion_audit.png",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16130,
-      "sha256": "a5d3b43e56a6da81b8706ef9fae5539965ada90480925b39e0c17a3b5502115f"
+      "bytes": 17753,
+      "sha256": "a3f89065478d7f03ada03a76f2d089e71a11f7efeb674ff9e6745722d653f022"
     },
     {
       "path": "tables/as039_astrospectrosb2_3d_masses_13.csv",
